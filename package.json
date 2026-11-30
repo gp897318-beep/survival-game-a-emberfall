@@ -1,0 +1,1 @@
+{"description":"Emberfall Isle — a castaway survival game: gather by day, survive Ashfang's wolf pack by night, build a raft and sail home.","engines":{"node":">=22.18"},"license":"MIT","name":"emberfall-isle","private":true,"scripts":{"build":"mkdir -p out && MAKEFUN_OUTPUT_DIR=out node main.ts","start":"node serve.ts"},"type":"module","version":"1.0.0"}
